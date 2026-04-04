@@ -1,0 +1,7 @@
+# install4j response file for MQTT.fx 1.7.1
+sys.adminRights$Boolean=true
+sys.installationDir=C\:\\Users\\\u5E38\u8FFD\u5B87\\Desktop\\\u6BD5\u8BBE\u5B9E\u4F8B\\mqttfx
+sys.languageId=en
+sys.programGroupAllUsers$Boolean=true
+sys.programGroupDisabled$Boolean=false
+sys.programGroupName=MQTT.fx
