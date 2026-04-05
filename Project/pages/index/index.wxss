@@ -1,0 +1,82 @@
+.container{
+    padding: 36rpx;
+}
+.header{
+    background-color: #24ce14;
+    color: white;
+    border-radius: 36rpx;
+    padding: 30rpx 40rpx;
+}
+.header-air{
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+}
+.header-per{
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+}
+.header-title{
+    display: flex;
+    justify-content: space-between;
+    font-size: 36px;
+}
+.header-tip{
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin-top: 15px;
+}
+.data{
+    margin-top: 15px;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fill,300rpx);
+    grid-gap: 36rpx;
+}
+.data-card{
+    background-color: white;
+    height: 80px;
+    box-shadow: white;
+    border-radius: 36rpx;
+    display: flex;
+    justify-content: space-between;
+    padding:  5px 10px;
+    border: 1px solid gray;
+}
+.data-card_icon{
+    margin-top: 0px;
+    height: 40px;
+    width: 40px;
+}
+.data-card_title{
+    text-align: right;
+    margin-top: 10px;
+    font-size: 15px;
+    color: gray;
+}
+.data-card_value{
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: gray;
+}
+.fan_value{
+    margin-top: 15px;
+    display: flex;
+}
+.fan{
+    margin: 0 5px;
+    font-size: 25px;
+    font-weight: bold;
+    color: gray;
+}
+.sub{
+    height: 30px;
+    width: 30px;
+}
+.add{
+    height: 30px;
+    width: 30px;
+}

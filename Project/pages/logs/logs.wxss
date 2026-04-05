@@ -1,0 +1,33 @@
+/* 隐藏按钮 - 终极方案 */
+.user-info-area {
+    position: absolute; /* 脱离文档流 */
+    width: 120rpx;      /* 与头像同宽高 */
+    height: 120rpx;
+    background: transparent !important; /* 透明背景 */
+    border: none !important;           /* 无边框 */
+    padding: 0 !important;
+    margin: 0 !important;
+    opacity: 0;         /* 完全透明 */
+    z-index: 10;        /* 确保按钮在顶层可点击 */
+  }
+  
+  /* 移除小程序按钮的默认样式 */
+  .user-info-area::after {
+    display: none !important;
+  }
+  
+  /* 头像图片样式 */
+  .user-img {
+    width: 120rpx;
+    height: 120rpx;
+    border-radius: 50%;
+    display: block;
+    position: relative; /* 确保图片在按钮下层 */
+    z-index: 1;
+  }
+  
+  /* 头像容器需要相对定位 */
+  .header-content {
+    position: relative;  /* 确保按钮绝对定位基于此容器 */
+    display: inline-block; /* 避免容器塌陷 */
+  }

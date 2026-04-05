@@ -1,0 +1,41 @@
+<view class="container">
+  <view class="user-header">
+    <image class="back-img" src="/pic/background.jpeg"/>
+    <view class="header-content">
+        <button 
+        class="user-info-area" 
+        open-type="chooseAvatar" 
+        bindchooseavatar="onChooseAvatar">
+        </button>
+        <image class="user-img" src="{{avatarUrl}}" />
+    </view>
+    <input 
+      class="user-name" 
+      type="nickname" 
+      value="{{nickName || '点击输入昵称'}}" 
+      placeholder="点击输入昵称"
+      bindblur="onNickNameBlur"
+    />
+  </view>
+  
+  <view class="user-content">
+    <view class="user-dev">
+      <view>设备型号</view>
+      <view>{{system}}</view>
+    </view>
+  </view>
+  
+  <view class="user-content">
+    <view class="user-ver">
+      <view>微信版本</view>
+      <view>{{version}}</view>
+    </view>
+  </view>
+  
+  <view class="user-content">
+    <view class="user-des">
+      <view>制作人</view>
+      <view>语何夕</view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,90 @@
+<!--index.wxml-->
+<view class="container">
+    <view class="header">
+        <view class="header-air">
+            <view>空气质量-{{airQuality}}</view>
+            <view>{{area}}-{{city}}</view>
+        </view>
+        <view class="header-title">
+            <view>{{temperature}}</view>
+            <view>{{weather}}</view>
+        </view>
+        <view class="header-per">
+            <view>体感温度: {{perTemp}}℃</view>
+            <view>PM2.5: {{pm}}μg/m3</view>
+        </view>
+        <view class="header-tip">
+            {{suggestion}}
+        </view>
+    </view>
+    <view class="data">
+        <view class="data-card">
+            <image class="data-card_icon" src="/pic/temperature.png"/>
+            <view>
+                <view class="data-card_title">温度</view>
+                <view class="data-card_value">{{ temp }}℃</view>
+            </view>
+        </view>
+        <view class="data-card">
+            <image class="data-card_icon" src="/pic/humidity.png"/>
+            <view>
+                <view class="data-card_title">湿度</view>
+                <view class="data-card_value">{{ humi }}%</view>
+            </view>
+        </view>
+        <view class="data-card">
+            <image class="data-card_icon" src="/pic/illuminance.png"/>
+            <view>
+                <view class="data-card_title">光照度</view>
+                <view class="data-card_value" >{{ light }}Lx</view>
+            </view>
+        </view>
+        <view class="data-card">
+            <image class="data-card_icon" src="/pic/light.png"/>
+            <view>
+                <view class="data-card_title">客厅灯</view>
+                <view class="data-card_value">
+                    <switch checked="{{led1}}" bindchange="onLed1Change" color="#1feb0d"/>
+                </view>
+            </view>
+        </view>
+        <view class="data-card">
+            <image class="data-card_icon" src="/pic/light.png"/>
+            <view>
+                <view class="data-card_title">卧室灯</view>
+                <view class="data-card_value">
+                    <switch checked="{{led2}}" bindchange="onLed2Change" color="#1feb0d"/>
+                </view>
+            </view>
+        </view>
+        <view class="data-card">
+            <image class="data-card_icon" src="/pic/light.png"/>
+            <view>
+                <view class="data-card_title">厨房灯</view>
+                <view class="data-card_value">
+                    <switch checked="{{led3}}" bindchange="onLed3Change" color="#1feb0d"/>
+                </view>
+            </view>
+        </view>
+        <view class="data-card">
+            <image class="data-card_icon" src="/pic/alarm.png"/>
+            <view>
+                <view class="data-card_title">报警器</view>
+                <view class="data-card_value">
+                    <switch checked="{{beep}}" bindchange="onBeepChange" color="#1feb0d"/>
+                </view>
+            </view>
+        </view>
+        <view class="data-card">
+            <image class="data-card_icon" src="/pic/fan.png"/>
+            <view>
+                <view class="data-card_title">风扇</view>
+                <view class="fan_value">
+                    <image bind:tap="fanSpeedSub" class="sub" src="/pic/subtract.png"/>
+                    <view class="fan">{{fan_level}}</view>
+                    <image bind:tap="fanSpeedAdd" class="add" src="/pic/add.png"/>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>
