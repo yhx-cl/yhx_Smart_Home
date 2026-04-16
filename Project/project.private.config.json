@@ -20,17 +20,5 @@
     "ignoreDevUnusedFiles": true
   },
   "libVersion": "3.8.9",
-  "condition": {
-    "miniprogram": {
-      "list": [
-        {
-          "name": "pages/index/index",
-          "pathName": "pages/index/index",
-          "query": "1001",
-          "scene": null,
-          "launchMode": "default"
-        }
-      ]
-    }
-  }
+  "condition": {}
 }

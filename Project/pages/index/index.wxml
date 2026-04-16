@@ -75,14 +75,21 @@
                 </view>
             </view>
         </view>
-        <view class="data-card">
+        <view class="data-card fan-card">
             <image class="data-card_icon" src="/pic/fan.png"/>
             <view>
                 <view class="data-card_title">风扇</view>
-                <view class="fan_value">
-                    <image bind:tap="fanSpeedSub" class="sub" src="/pic/subtract.png"/>
-                    <view class="fan">{{fan_level}}</view>
-                    <image bind:tap="fanSpeedAdd" class="add" src="/pic/add.png"/>
+                <view class="fan_control">
+                    <view class="fan-speed-text">{{fanSpeedText}}</view>
+                    <view class="fan_controls">
+                        <view class="fan-btn minus-btn" bind:tap="fanSpeedSub">
+                            <text>-</text>
+                        </view>
+                        <view class="fan-level" style="background-color: {{fanLevelColor}}">{{fan_level}}</view>
+                        <view class="fan-btn plus-btn" bind:tap="fanSpeedAdd">
+                            <text>+</text>
+                        </view>
+                    </view>
                 </view>
             </view>
         </view>
